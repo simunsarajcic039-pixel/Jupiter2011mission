@@ -1,0 +1,7 @@
+{
+  "appId": "com.jupiter2011.game",
+  "appName": "JUPITER 2011",
+  "webDir": "www",
+  "server": { "androidScheme": "http", "cleartext": true },
+  "android": { "allowMixedContent": true }
+}
